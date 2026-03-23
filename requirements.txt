@@ -1,0 +1,16 @@
+torch
+torchvision
+torchaudio
+opencv-python
+pillow
+pytesseract
+pandas
+numpy
+grad-cam
+matplotlib
+google-generativeai
+python-dotenv
+scikit-learn
+seaborn
+
+flask

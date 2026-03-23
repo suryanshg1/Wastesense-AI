@@ -1,0 +1,178 @@
+﻿
+
+ProcessId      : 20892
+CommandLine    : c:\Us
+                 ers\r
+                 anch\
+                 OneDr
+                 ive\D
+                 eskto
+                 p\was
+                 tesen
+                 se\.v
+                 env\S
+                 cript
+                 s\pyt
+                 hon.e
+                 xe c:
+                 \User
+                 s\ran
+                 ch\.a
+                 ntigr
+                 avity
+                 \exte
+                 nsion
+                 s\ms-
+                 pytho
+                 n.pyt
+                 hon-2
+                 026.0
+                 .0-un
+                 ivers
+                 al\py
+                 thon_
+                 files
+                 \run-
+                 jedi-
+                 langu
+                 age-s
+                 erver
+                 .py
+CreationDate   : 20260
+                 20523
+                 0928.
+                 02081
+                 8+330
+KernelModeTime : 46875
+                 0
+UserModeTime   : 15625
+                 0
+
+ProcessId      : 30800
+CommandLine    : "c:\U
+                 sers\
+                 ranch
+                 \OneD
+                 rive\
+                 Deskt
+                 op\ds
+                 a 
+                 with 
+                 pytho
+                 n\.ve
+                 nv\Sc
+                 ripts
+                 \pyth
+                 on.ex
+                 e" c:
+                 \User
+                 s\ran
+                 ch\.a
+                 ntigr
+                 avity
+                 \exte
+                 nsion
+                 s\ms-
+                 pytho
+                 n.pyt
+                 hon-2
+                 026.0
+                 .0-un
+                 ivers
+                 al\py
+                 thon_
+                 files
+                 \run-
+                 jedi-
+                 langu
+                 age-s
+                 erver
+                 .py
+CreationDate   : 20260
+                 20523
+                 1758.
+                 52960
+                 5+330
+KernelModeTime : 78125
+                 0
+UserModeTime   : 0
+
+ProcessId      : 2160
+CommandLine    : "c:\U
+                 sers\
+                 ranch
+                 \OneD
+                 rive\
+                 Deskt
+                 op\ds
+                 a 
+                 with 
+                 pytho
+                 n\.ve
+                 nv\Sc
+                 ripts
+                 \pyth
+                 on.ex
+                 e" c:
+                 \User
+                 s\ran
+                 ch\.a
+                 ntigr
+                 avity
+                 \exte
+                 nsion
+                 s\ms-
+                 pytho
+                 n.pyt
+                 hon-2
+                 026.0
+                 .0-un
+                 ivers
+                 al\py
+                 thon_
+                 files
+                 \lib\
+                 jedil
+                 sp\je
+                 di\in
+                 feren
+                 ce\co
+                 mpile
+                 d\sub
+                 proce
+                 ss\__
+                 main_
+                 _.py 
+                 c:\Us
+                 ers\r
+                 anch\
+                 .anti
+                 gravi
+                 ty\ex
+                 tensi
+                 ons\m
+                 s-pyt
+                 hon.p
+                 ython
+                 -2026
+                 .0.0-
+                 unive
+                 rsal\
+                 pytho
+                 n_fil
+                 es\li
+                 b\jed
+                 ilsp 
+                 3.13.
+                 9
+CreationDate   : 20260
+                 20523
+                 1801.
+                 52831
+                 5+330
+KernelModeTime : 62500
+                 0
+UserModeTime   : 0
+
+
+

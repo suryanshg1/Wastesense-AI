@@ -1,0 +1,18 @@
+{
+  "gemini_data": {
+    "message": "The item is a contoured beverage bottle, deep emerald green in color. It is rigid and glossy, with heavy embossed detailing covering the main body, giving it a stylized or unique shape. It has a narrow neck with a small yellow label attached. It visually resembles thick, colored glass or a rigid specialty plastic container.",
+    "status": "active",
+    "type": "assistance"
+  },
+  "heatmap_url": "/static/uploads/heatmap_de63135a563c4a23b937ab2595a994d6.jpg",
+  "image_url": "/static/uploads/c341128e76af45c898c2e6c6c99290e7.jpg",
+  "result": {
+    "action": "Landfill / General Waste",
+    "confidence": "0.46",
+    "disposal_category": "General Waste",
+    "material_type": "Trash",
+    "ocr_text": "None",
+    "reason": "Identified as general non-recyclable waste.",
+    "waste_type": "Trash"
+  }
+}

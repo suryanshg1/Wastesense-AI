@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WasteSense AI | Intelligent Sorting</title>
+    <!-- Google Fonts: Outfit for Modern aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=6">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Video Background -->
+    <div class="video-bg">
+        <!-- You can replace this with a local video file if you have one. 
+             Using a high-quality CSS gradient fallback for now to ensure it works immediately. -->
+    </div>
+
+    <div class="overlay"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <i class="fas fa-leaf"></i> WasteSense AI
+            </div>
+            <p class="tagline">Next-Gen Neuro-Symbolic Waste Analysis</p>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="interaction-area">
+
+            <!-- Left: Upload Zone -->
+            <section class="card upload-card" id="upload-zone">
+                <div class="upload-content">
+                    <div class="icon-container">
+                        <i class="fas fa-cloud-upload-alt jiggle"></i>
+                    </div>
+                    <h2>Analyze Item</h2>
+                    <p>Drag & Drop specific waste item here</p>
+                    <button class="btn-primary" onclick="document.getElementById('file-input').click()">
+                        Choose File
+                    </button>
+                    <input type="file" id="file-input" hidden accept="image/*">
+                </div>
+
+                <!-- Preview Area -->
+                <div class="preview-container hidden" id="preview-container">
+                    <img id="image-preview" src="" alt="Preview">
+                    <div class="scan-line hidden" id="scan-line"></div>
+                </div>
+            </section>
+
+            <!-- Right: Results Panel -->
+            <section class="card result-card hidden" id="result-panel">
+                <div class="result-header">
+                    <h3>Analysis Report</h3>
+                    <!-- Confidence Meter -->
+                    <div class="confidence-container">
+                        <div class="confidence-bar" id="confidence-bar"></div>
+                        <span class="confidence-text" id="confidence-text">0% Match</span>
+                    </div>
+                </div>
+
+                <div class="result-body">
+                    <div class="info-group">
+                        <label>Identified Object</label>
+                        <h1 id="result-waste-type">Plastic Bottle</h1>
+                    </div>
+
+                    <div class="info-row">
+                        <div class="valid-c">
+                            <div class="mini-label">Material</div>
+                            <span id="result-material">PET Plastic</span>
+                        </div>
+                        <div class="valid-c">
+                            <div class="mini-label">Scan Text</div>
+                            <span id="result-ocr">PET, RECYCLE</span>
+                        </div>
+                    </div>
+
+                    <div class="action-box" id="action-box">
+                        <i class="fas fa-recycle" id="action-icon"></i>
+                        <div>
+                            <h4>Recommended Action</h4>
+                            <span id="result-action">Recycle (Rinse First)</span>
+                        </div>
+                    </div>
+
+                    <div class="reasoning-box">
+                        <h5><i class="fas fa-brain"></i> AI Reasoning</h5>
+                        <p id="result-reason">Detected PET text on plastic surface, confirming recyclability.</p>
+                    </div>
+
+                    <!-- Gemini Box -->
+                    <div class="gemini-box hidden" id="gemini-box">
+                        <h5><i class="fas fa-robot"></i> AI Assistant</h5>
+                        <p id="gemini-message">...</p>
+                    </div>
+
+                    <!-- Toggle Heatmap -->
+                    <div class="heatmap-toggle">
+                        <label class="switch">
+                            <input type="checkbox" id="heatmap-switch">
+                            <span class="slider round"></span>
+                        </label>
+                        <span>Show AI Heatmap (XAI)</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Built with PyTorch & Flask • WasteSense Project
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loader-overlay hidden" id="loader">
+        <div class="spinner"></div>
+        <p>Analyzing Neural Features...</p>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}?v=6"></script>
+</body>
+
+</html>

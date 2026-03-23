@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "waste_type": "cardboard",
+    "material_type": "Unknown",
+    "disposal_category": "Uncertain",
+    "recommended_action": "Manual Check Required",
+    "confidence_score": "23.4%"
+  },
+  "explanation": {
+    "visual_reasoning": "Model focused on features shown in heatmap_glass_0.jpg",
+    "logic_reasoning": "Model confidence (0.23) is too low.",
+    "ocr_context": "No relevant text detected."
+  },
+  "debug": {
+    "predicted_class_raw": "cardboard",
+    "attributes": "{'material': 'cardboard', 'type': 'Unknown', 'bio_degradable': False, 'keywords': []}"
+  }
+}
